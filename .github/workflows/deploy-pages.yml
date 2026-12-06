@@ -31,7 +31,7 @@ jobs:
         run: npm ci
 
       - name: Build with Quartz
-        run: npx quartz build
+        run: node ./quartz/bootstrap-cli.mjs build
 
       - uses: actions/upload-pages-artifact@v3
         with:
